@@ -23,7 +23,7 @@ To understand and implement fundamental and advanced Deep Learning concepts thro
 | S.No | Experiment | Status |
 |---|---|---|
 | 01 | Implementation of Basic Perceptron for Binary Classification | Completed |
-| 02 | Multilayer Perceptron (MLP) using TensorFlow/Keras on MNIST | Pending |
+| 02 | Multilayer Perceptron (MLP) using TensorFlow/Keras on MNIST | Completed |
 | 03 | Implementation of Activation Functions (ReLU, Sigmoid, Tanh) | Pending |
 | 04 | Comparison of Optimizers (SGD, Adam, RMSprop) | Pending |
 | 05 | CNN for CIFAR-10 Image Classification | Pending |
